@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="간단하고 트렌디한 Todo 앱으로 할 일을 효율적으로 관리하세요">
+    <title>✨ Todo App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="title-icon">✨</span>
+                My Todos
+            </h1>
+            <p class="subtitle">오늘 할 일을 기록하세요 <span class="shortcut-hint">(Ctrl+K로 빠르게 입력)</span></p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    class="todo-input" 
+                    placeholder="할 일을 입력하세요..."
+                    maxlength="500"
+                    autocomplete="off"
+                />
+                <span id="charCount" class="char-count">0/500</span>
+                <button id="addBtn" class="add-btn">
+                    <span class="btn-icon">+</span>
+                    추가
+                </button>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <span class="stat-label">전체</span>
+                <span id="totalCount" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">완료</span>
+                <span id="completedCount" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">진행중</span>
+                <span id="pendingCount" class="stat-value">0</span>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <button class="filter-btn active" data-filter="all">전체</button>
+            <button class="filter-btn" data-filter="pending">진행중</button>
+            <button class="filter-btn" data-filter="completed">완료</button>
+        </div>
+
+        <div id="todoList" class="todo-list">
+            <!-- Todos will be inserted here -->
+        </div>
+
+        <div id="emptyState" class="empty-state">
+            <div class="empty-icon">📝</div>
+            <p class="empty-text">아직 할 일이 없습니다</p>
+            <p class="empty-subtext">위에서 새로운 할 일을 추가해보세요!</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
