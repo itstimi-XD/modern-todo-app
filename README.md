@@ -1,6 +1,6 @@
-# ✨ Todo App - 완전판
+# ✨ Modern Todo App
 
-간단하고 트렌디한 Todo 관리 앱입니다. **웹, 모바일(React Native), iOS 네이티브**를 모두 지원합니다.
+간단하고 트렌디한 Todo 관리 앱입니다. **웹, 모바일(React Native), iOS 네이티브**를 모두 지원하는 풀스택 애플리케이션입니다.
 
 ## 🚀 빠른 시작
 
