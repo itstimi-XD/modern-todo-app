@@ -11,11 +11,17 @@
   "dependencies": {
     "expo": "~50.0.0",
     "expo-status-bar": "~1.11.1",
+    "expo-constants": "~15.4.0",
+    "expo-notifications": "~0.27.0",
+    "expo-device": "~6.0.0",
     "react": "18.2.0",
     "react-native": "0.73.0",
     "react-native-paper": "^5.11.0",
+    "react-native-reanimated": "~3.6.0",
+    "react-native-gesture-handler": "~2.14.0",
     "@react-native-async-storage/async-storage": "1.21.0",
-    "react-native-vector-icons": "^10.0.3"
+    "react-native-vector-icons": "^10.0.3",
+    "@react-native-community/netinfo": "^11.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0"
